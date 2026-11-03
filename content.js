@@ -2228,7 +2228,7 @@ let powerWords = [
   },
   {
     "words": "And David said to Gad, \'I am in great distress. Please let me fall into the hand of the LORD, for His mercies are very great; but do not let me fall into the hand of man.\'",
-    "source": "1 Chr 21:9"
+    "source": "1 Chr 21:13"
   },
   {
     "words": "Then Amaziah said to the man of God, \'But what shall we do about the hundred talents which I have given to the troops of Israel?\' And the man of God answered, \'The LORD is able to give you much more than this.\'",
